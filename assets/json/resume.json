@@ -86,7 +86,9 @@
       "summary": "",
       "highlights": [
         "Part of the <a href=\"https://sites.google.com/view/chohsieh-research/home\">CML Lab</a>, advised by <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Prof. Cho-Jui Hsieh</a>.",
-        "Working on <i>Flip What Fails</i> (first author): RL post-training of text-to-image models on long real-user prompts with counterfactual pairs that flip only the requirements a model fails, preserving satisfied ones."
+        "Identified zero-success groups in group-relative RL: when no image sampled for a prompt satisfies one of its requirements, the requirement adds nothing to any image's reward.",
+        "Developed CoFI, which draws additional images under guidance away from a counterfactual prompt that differs only in that requirement, and trains on the images a VLM judge verifies.",
+        "Raised the pass rate on held-out requirements from 39.8% (DiffusionNFT) to 43.9% <b>(arXiv '26)</b>."
       ]
     },
     {
@@ -116,6 +118,14 @@
     }
   ],
   "publications": [
+    {
+      "name": "Counterfactual First-Success Injection for Text-to-Image Diffusion RL",
+      "authors": "Hayeon Jeong, Jong-Seok Lee, Cho-Jui Hsieh",
+      "publisher": "arXiv preprint, 2026",
+      "releaseDate": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05897",
+      "summary": "In group-relative RL for text-to-image models, a prompt requirement that no sampled image satisfies gives no learning signal. We propose CoFI, which samples extra images with guidance away from a counterfactual prompt that differs only in the failed requirement, injects the ones that satisfy it into the group, and trains on them with DiffusionNFT. CoFI raises the pass rate on held-out requirements from 39.8% to 43.9% and outscores DiffusionNFT on GenEval, DPG-Bench and Arena-T2I Hard."
+    },
     {
       "name": "Dominating vs. Dominated: Concept-Level Generative Collapse in Diffusion Models",
       "authors": "Hayeon Jeong, Jong-Seok Lee",
