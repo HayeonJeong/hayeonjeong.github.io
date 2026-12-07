@@ -5,7 +5,7 @@ title: "Phonetic-Aware Encoder Tuning"
 description: "Progress update: from phonetic CTC supervision to articulatory-feature heads for L2 Korean ASR"
 img: assets/img/projects/1_phonetic/phonetic_thumnail.png
 importance: 1
-category: 2025
+category: 2026
 related_publications: false
 _styles: >
   .post article table {

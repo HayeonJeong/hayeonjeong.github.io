@@ -6,7 +6,7 @@
     "email": "hayeon.jeong@yonsei.ac.kr",
     "phone": "",
     "url": "https://hayeonjeong.github.io/",
-    "summary": "I am an M.S. student at Yonsei University (<a href=\"http://mcml.yonsei.ac.kr/\">MCML Lab</a>, advised by <a href=\"http://mcml.yonsei.ac.kr/professor\">Prof. Jong-Seok Lee</a>), currently a Visiting Researcher at the <a href=\"https://sites.google.com/view/chohsieh-research/home\">CML Lab</a>, UCLA (advised by <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Prof. Cho-Jui Hsieh</a>). My research interests span visual generative models, post-training for generative models, mechanistic interpretability, and AI safety & reliability.",
+    "summary": "I am an M.S. student at Yonsei University (<a href=\"http://mcml.yonsei.ac.kr/\">MCML Lab</a>, advised by <a href=\"http://mcml.yonsei.ac.kr/professor\">Prof. Jong-Seok Lee</a>). From May to October 2026, I was a Visiting Researcher at the <a href=\"https://sites.google.com/view/chohsieh-research/home\">CML Lab</a>, UCLA, advised by <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Prof. Cho-Jui Hsieh</a>. My research interests span visual generative models, post-training for generative models, mechanistic interpretability, and AI safety & reliability.",
     "location": {
       "address": "Seoul, Republic of Korea",
       "postalCode": "",
@@ -72,8 +72,8 @@
       "studyType": "Bachelor of Science",
       "startDate": "2020-03-03",
       "endDate": "2025-02-21",
-      "score": "4.11/4.5, Magna Cum Laude",
-      "summary": "4.11/4.5 GPA (Magna Cum Laude)"
+      "score": "4.11/4.50, Department Academic Excellence Award",
+      "summary": "4.11/4.50 GPA (Department Academic Excellence Award)"
     }
   ],
   "research experience": [
@@ -100,7 +100,9 @@
       "summary": "",
       "highlights": [
         "Part of the <a href=\"http://mcml.yonsei.ac.kr/\">MCML Lab</a>, advised by <a href=\"http://mcml.yonsei.ac.kr/professor\">Prof. Jong-Seok Lee</a>.",
-        "Formalized concept dominance in multi-concept diffusion generation and built DominanceBench; showed via controlled fine-tuning that low training-image diversity drives it, and found through head ablation that, unlike memorization, it cannot be removed by ablating any small set of heads <b>(ACCV '26, Oral)</b>."
+        "Formalized concept dominance in multi-concept diffusion generation and built DominanceBench.",
+        "Showed with controlled fine-tuning that low training-image diversity drives dominance.",
+        "Found with head ablation that dominance, unlike memorization, is not removed by ablating any small set of heads <b>(ACCV '26, Oral)</b>."
       ]
     },
     {
@@ -146,9 +148,9 @@
   "projects": [
     {
       "name": "Phonetic-Aware Encoder Tuning for L2 Korean Speech Recognition",
-      "summary": "Automatic speech recognition (ASR) framework robust to phonetic disruption in non-native Korean speech via a LoRA-adapted Whisper encoder with auxiliary connectionist temporal classification (CTC) supervision.",
-      "startDate": "2025-09-01",
-      "endDate": "2025-12-31",
+      "summary": "Automatic speech recognition (ASR) framework robust to phonetic disruption in non-native Korean speech via a LoRA-adapted Whisper encoder with auxiliary connectionist temporal classification (CTC) supervision. Reduced character error rate by 6.6–10.8% (relative) for native speakers of Japanese, Chinese, and Vietnamese.",
+      "startDate": "2026-01-01",
+      "endDate": "2026-04-30",
       "url": "https://drive.google.com/file/d/1kqZbzpuM9qS_IGhl1S0CaLlf8Dck-QxD/view?usp=sharing"
     },
     {
@@ -160,7 +162,7 @@
     },
     {
       "name": "Lightweight DenseNet",
-      "summary": "EMNIST classifier with a DenseNet variant using 10× fewer parameters than ResNet-50 and half the training time, and 2× faster than DenseNet-121. Team of 4 (team lead).",
+      "summary": "EMNIST classifier with a DenseNet variant that reaches higher test accuracy than ResNet-50 (90.7% vs. 90.4%) with 10× fewer parameters, and runs 2× faster than DenseNet-121 in evaluation and inference. Team of 4 (team lead).",
       "startDate": "2024-03-01",
       "endDate": "2024-06-30",
       "url": "https://github.com/HayeonJeong/2024_Spring_ANN"
@@ -168,21 +170,27 @@
   ],
   "honors and awards": [
     {
+      "title": "President's Scholarship (Truth Award) (25% Tuition, Merit-based)",
+      "date": "2024",
+      "awarder": "Soongsil University",
+      "summary": ""
+    },
+    {
       "title": "Best Paper Award (KISA President's Award)",
       "date": "2024",
       "awarder": "KIISC Chungcheong Conference",
       "summary": ""
     },
     {
-      "title": "Professor's Scholarship (50% Tuition, Merit-based)",
+      "title": "2nd Place, Undergraduate Thesis Competition",
       "date": "2024",
-      "awarder": "School of Electronic and Information Engineering, Soongsil University",
+      "awarder": "Soongsil University",
       "summary": ""
     },
     {
-      "title": "Truth Award – Professor's Scholarship (25% Tuition, Merit-based)",
+      "title": "Professor's Scholarship (50% Tuition, Merit-based)",
       "date": "2024",
-      "awarder": "Soongsil University",
+      "awarder": "School of Electronic and Information Engineering, Soongsil University",
       "summary": ""
     },
     {
@@ -221,7 +229,8 @@
       "icon": "fa-solid fa-layer-group",
       "keywords": [
         "PyTorch",
-        "Hugging Face (Diffusers/Transformers)"
+        "Hugging Face (Diffusers/Transformers)",
+        "vLLM"
       ]
     },
     {
@@ -229,34 +238,45 @@
       "icon": "fa-solid fa-toolbox",
       "keywords": [
         "Git",
-        "LaTeX"
+        "LaTeX",
+        "Weights & Biases",
+        "Gemini API"
+      ]
+    },
+    {
+      "name": "Methods",
+      "icon": "fa-solid fa-flask",
+      "keywords": [
+        "Multi-GPU RL post-training",
+        "LoRA fine-tuning",
+        "VLM-as-judge evaluation"
       ]
     }
   ],
   "other experience": [
     {
-      "title": "Trainee, SK Hynix Semiconductor Curriculum 2.0 (SUNI × SK hynix)",
-      "startDate": "2023-09-01",
-      "endDate": "2023-12-31",
-      "summary": "Completed coursework on the semiconductor market, memory devices (DRAM, NAND), CIS, and industry trends."
+      "title": "Team Lead, deep daiv. NLP track",
+      "startDate": "2023-07-01",
+      "endDate": "2023-10-31",
+      "summary": "Built HowAreUToday, an AI diary web app with a fine-tuned KoT5 summarization model and an LLM chatbot server."
     },
     {
       "title": "Data Annotator, AI Training Data Construction Project (Univa)",
       "startDate": "2022-07-01",
       "endDate": "2022-09-30",
-      "summary": "Annotated mathematical-equation images to build supervised training data for an OCR recognition model."
+      "summary": "Annotated images of mathematical equations as training data for an OCR model."
     },
     {
-      "title": "Baird Volunteer Corps Member, Soongsil University",
+      "title": "Member, Baird Volunteer Corps, Soongsil University",
       "startDate": "2020-10-01",
       "endDate": "2022-02-28",
-      "summary": "Contributed to community safety through a CCTV installation project with the local police station and youth education programs."
+      "summary": "Surveyed residents with the local police station on where CCTV cameras were needed, and took part in youth education programs."
     },
     {
-      "title": "KT Mentoring Program Mentor",
-      "startDate": "2020-10-01",
-      "endDate": "2022-03-31",
-      "summary": "Developed a 6-month Math/English curriculum for middle school students."
+      "title": "Mentor, KT Mentoring Program",
+      "startDate": "2021-11-01",
+      "endDate": "2022-04-30",
+      "summary": "Developed and taught a 6-month Math/English curriculum (80 hours) for middle school students."
     }
   ],
   "languages": [
@@ -267,7 +287,7 @@
     },
     {
       "language": "English",
-      "fluency": "Professional working proficiency",
+      "fluency": "Professional working proficiency (TOEFL iBT 100/120)",
       "icon": ""
     }
   ],
@@ -294,6 +314,11 @@
       "name": "Jong-Seok Lee",
       "icon": "fa-solid fa-user-graduate",
       "reference": "Jong-Seok Lee is a professor of School of Integrated Technology at Yonsei University. He is a co-author of the paper 'Dominating vs. Dominated: Concept-Level Generative Collapse in Diffusion Models'."
+    },
+    {
+      "name": "Cho-Jui Hsieh",
+      "icon": "fa-solid fa-user-graduate",
+      "reference": "Cho-Jui Hsieh is a professor of Computer Science at UCLA and a co-author of the paper 'Counterfactual First-Success Injection for Text-to-Image Diffusion RL'."
     }
   ]
 }
