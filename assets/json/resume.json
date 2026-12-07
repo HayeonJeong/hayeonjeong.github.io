@@ -6,7 +6,7 @@
     "email": "hayeon.jeong@yonsei.ac.kr",
     "phone": "",
     "url": "https://hayeonjeong.github.io/",
-    "summary": "I am an M.S. student at Yonsei University (<a href=\"http://mcml.yonsei.ac.kr/\">MCML Lab</a>, advised by <a href=\"http://mcml.yonsei.ac.kr/professor\">Prof. Jong-Seok Lee</a>). From May to October 2026, I was a Visiting Researcher at the <a href=\"https://sites.google.com/view/chohsieh-research/home\">CML Lab</a>, UCLA, advised by <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Prof. Cho-Jui Hsieh</a>. My research interests span visual generative models, post-training for generative models, mechanistic interpretability, and AI safety & reliability.",
+    "summary": "I am an M.S. student at Yonsei University (<a href=\"http://mcml.yonsei.ac.kr/\">MCML Lab</a>, advised by <a href=\"http://mcml.yonsei.ac.kr/professor\">Prof. Jong-Seok Lee</a>). From May to October 2026, I was a Visiting Researcher at the <a href=\"https://sites.google.com/view/chohsieh-research/home\">CML Lab</a>, UCLA, advised by <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Prof. Cho-Jui Hsieh</a>. My research asks why visual generative models fail to generate what a prompt asks for, and how to fix it through training.",
     "location": {
       "address": "Seoul, Republic of Korea",
       "postalCode": "",
